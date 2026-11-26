@@ -80,6 +80,9 @@ The HR Analytics Dashboard provides a consolidated view of employee workforce me
 **Project Category:** Data Analytics / HR Analytics
 **Tool:** Microsoft Power BI
 
+## Dashboard Preview
+
+![HR Analytics Dashboard](Screenshots/dashboard-overview.png)
 
 ## Author
 Radhika Lagad
