@@ -82,7 +82,7 @@ The HR Analytics Dashboard provides a consolidated view of employee workforce me
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](Screenshots/dashboard-overview.png)
+Dashboard Overview.png
 
 ## Author
 Radhika Lagad
